@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy>=1.24
+akshare>=1.12
+statsmodels>=0.14
+linearmodels>=5.3
+matplotlib>=3.7
+openpyxl>=3.1

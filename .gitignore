@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (原始数据与指数文件不提交)
+data/raw/
+data/interim/*.csv
+data/external/*.csv
+!data/external/.gitkeep
+
+# Results and figures (可选：示例图表可提交，运行产物不提交)
+results/*.csv
+results/*.txt
+figures/*.png
+!results/.gitkeep
+!figures/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
